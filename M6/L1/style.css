@@ -1,0 +1,52 @@
+/*body{
+    margin:0;
+    font-family:"Baloo Tamma 2", sans-serif;
+    background:#fff;
+}*/
+.navigation{
+    background: #222;
+    border-top: 2px solid #f2a900;
+    padding: 12px 40px !important;
+}
+.brand-logo{
+    height: 26px;
+    width: auto;
+}
+.navigation-link{
+    text-decoration: none;
+    font-size:14px ;
+    font-weight:500 ;
+    color:#fff !important ;
+
+}
+.navigation-link:hover{
+    color:#f2a900 !important;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #252525;
+  font-family: "Baloo Tamma 2", cursive;
+}
+/* Main Heading Font */
+.m-heading {
+  font-family: "Roboto Slab", serif;
+}
+.text-white{
+	color: white;
+}
+/* Main Container height*/
+.main-container {
+  height: 100vh;
+  display:flex;
+  flex-direction: row;
+ justify-content:center ;
+  align-items: flex-start;
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScs6M7MmWkjybZ9gRSdKRdqrzaUV2P_Ohp9e88EyTK8Q&s=10');
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+
